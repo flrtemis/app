@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="AUTH_REQUIRE_TITLE">Navigate home</string>
+<string name="CAMERA">Navigate up</string>
+<string name="CHOOSE_IMAGE">More options</string>
+<string name="CronetProviderClassName">Done</string>
+<string name="DOWNLOAD_COMPLETED">See all</string>
+<string name="DOWNLOAD_DESCRIPTION">Choose an app</string>
+<string name="DOWNLOAD_STARTED">OFF</string>
+<string name="EXTERNAL_WRITE_PERMISSION_LACK">ON</string>
+<string name="FreeformWindowOrientation_landscape">Alt+</string>
+<string name="FreeformWindowOrientation_portrait">Ctrl+</string>
+<string name="FreeformWindowSize_maximize">delete</string>
+<string name="FreeformWindowSize_phone">enter</string>
+<string name="FreeformWindowSize_tablet">Function+</string>
+<string name="INVALID_URL">Meta+</string>
+<string name="LOADING">Shift+</string>
+<string name="MEDIA_CAPTURE_PERMISSION_REQUEST">space</string>
+<string name="MEDIA_CAPTURE_PERMISSION_REQUEST_TITLE">Sym+</string>
+<string name="MICROPHONE">Menu+</string>
+<string name="ObbAccessPermissionMessage">Search…</string>
+<string name="ObbAccessPermissionSettingsButton">Clear query</string>
+<string name="PASSWORD">Search query</string>
+<string name="SAVE_IMAGE">Search</string>
+<string name="USERNAME">Submit query</string>
+<string name="abc_action_bar_home_description">Voice search</string>
+<string name="abc_action_bar_up_description">Share with</string>
+<string name="abc_action_menu_overflow_description">Share with %s</string>
+<string name="abc_action_mode_done">Collapse</string>
+<string name="abc_activity_chooser_view_see_all">Answer</string>
+<string name="abc_activitychooserview_choose_application">Video</string>
+<string name="abc_capital_off">Decline</string>
+<string name="abc_capital_on">Hang up</string>
+<string name="abc_menu_alt_shortcut_label">Incoming call</string>
+<string name="abc_menu_ctrl_shortcut_label">On-going call</string>
+<string name="abc_menu_delete_shortcut_label">Screening an incoming call</string>
+<string name="abc_menu_enter_shortcut_label">Link copied to clipboard</string>
+<string name="abc_menu_function_shortcut_label">Copy link</string>
+<string name="abc_menu_meta_shortcut_label">Open in browser</string>
+<string name="abc_menu_shift_shortcut_label">Share link</string>
+<string name="abc_menu_space_shortcut_label">Search</string>
+<string name="abc_menu_sym_shortcut_label">999+</string>
+</resources>

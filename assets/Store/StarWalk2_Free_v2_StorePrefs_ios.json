@@ -1,0 +1,19 @@
+ {
+    "Tabs" :
+    [
+    	{
+    		"title" : "SKY_OBJECTS_TITLE",
+    		"banner" : "SWStore.UnlockAndSkypack",
+    		"items" : ["SWStore.Unlock","SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.RED","SWStore.SWKMovies"]
+    	}
+	],
+	"images": {
+		"SWStore.UnlockAndSkypack": "SWStore.Skypack"
+	},
+	"videos": {
+		"SWStore.UnlockAndSkypack": "SWStore.Skypack"
+	},
+	"removeEnabled":0,
+	"autoResume":1,
+	"packProgressEnabled":1
+}

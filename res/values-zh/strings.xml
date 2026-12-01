@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="AUTH_REQUIRE_TITLE">需要授权</string>
+<string name="CAMERA">相机</string>
+<string name="CHOOSE_IMAGE">选择图片</string>
+<string name="CronetProviderClassName">下载完成</string>
+<string name="DOWNLOAD_COMPLETED">"将文件保存到“下载”文件夹 "</string>
+<string name="DOWNLOAD_DESCRIPTION">下载已开始</string>
+<string name="DOWNLOAD_STARTED">没有外部存储写入权限。</string>
+<string name="EXTERNAL_WRITE_PERMISSION_LACK">无效的 URL</string>
+<string name="FreeformWindowOrientation_landscape">加载中…</string>
+<string name="FreeformWindowOrientation_portrait">"允许'%1$s'访问%2$s吗？"</string>
+<string name="FreeformWindowSize_maximize">权限请求</string>
+<string name="FreeformWindowSize_phone">麦克风</string>
+<string name="FreeformWindowSize_tablet">獲得儲存權限才能安裝和存取%s應用的所有資料。</string>
+<string name="INVALID_URL">前往設置</string>
+<string name="LOADING">密码</string>
+<string name="MEDIA_CAPTURE_PERMISSION_REQUEST">保存图片</string>
+<string name="MEDIA_CAPTURE_PERMISSION_REQUEST_TITLE">用户名</string>
+</resources>

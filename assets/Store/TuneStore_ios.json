@@ -1,0 +1,19 @@
+{
+    "ProductName":"StarWalk",
+    "ProductNameSuffix":"2_Free_v2",
+	"StorageURL": "https://store.swalk.co/slw_storage",
+	"AlternativeStorageURLs": [
+		"https://star-walk-2.sfo2.cdn.digitaloceanspaces.com/slw_storage"
+	],
+	"StoreFilesURL":"https://static.swalk.co/storeprefs/StarWalk2/v3/",
+    "SpecialSuffix": "UnlockAndSkypackSale",
+    "versions" : 
+	{
+		"SWStore.Constellations" : 3,
+		"SWStore.DSO" : 3,
+		"SWStore.ExtSS" : 13,
+		"SWStore.Satellites" : 18,
+		"SWStore.PlanetsUpgrade" : 17,
+		"SWStore.RED" : 16
+	}
+}

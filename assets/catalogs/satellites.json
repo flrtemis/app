@@ -1,0 +1,170 @@
+{
+    "sections":[
+                "Special-Interest",
+                "Weather & Earth Resources",
+                "Communications",
+                "Navigation",
+                "Scientific",
+                "Miscellaneous"
+                ],
+    "categories":[
+                  {
+                  "name":"Main_v4",
+                  "localizedName":"Main Satellites",
+                  "section":"Special-Interest"
+                  },
+                  {
+                  "name":"Last 30 Days' Launches",
+                  "section":"Special-Interest"
+                  },
+                  {
+                  "name":"International Space Station",
+                  "section":"Special-Interest"
+                  },
+                  {
+                  "name":"100 (or so) Brightest",
+                  "section":"Special-Interest"
+                  },
+                  {
+                  "name":"FENGYUN 1C Debris",
+                  "section":"Special-Interest"
+                  },
+                  {
+                  "name":"IRIDIUM 33 Debris",
+                  "section":"Special-Interest"
+                  },
+                  {
+                  "name":"COSMOS 2251 Debris",
+                  "section":"Special-Interest"
+                  },
+                  {
+                  "name":"Weather",
+                  "section":"Weather & Earth Resources"
+                  },
+                  {
+                  "name":"NOAA",
+                  "section":"Weather & Earth Resources"
+                  },
+                  {
+                  "name":"GOES",
+                  "section":"Weather & Earth Resources"
+                  },
+                  {
+                  "name":"Earth Resources",
+                  "section":"Weather & Earth Resources"
+                  },
+                  {
+                  "name":"Search & Rescue (SARSAT)",
+                  "section":"Weather & Earth Resources"
+                  },
+                  {
+                  "name":"Disaster Monitoring",
+                  "section":"Weather & Earth Resources"
+                  },
+                  {
+                  "name":"Tracking and Data Relay Satellite System (TDRSS)",
+                  "section":"Weather & Earth Resources"
+                  },
+                  {
+                  "name":"Geostationary",
+                  "section":"Communications"
+                  },
+                  {
+                  "name":"Intelsat",
+                  "section":"Communications"
+                  },
+                  {
+                  "name":"Gorizont",
+                  "section":"Communications"
+                  },
+                  {
+                  "name":"Raduga",
+                  "section":"Communications"
+                  },
+                  {
+                  "name":"Molniya",
+                  "section":"Communications"
+                  },
+                  {
+                  "name":"Iridium",
+                  "section":"Communications"
+                  },
+                  {
+                  "name":"Orbcomm",
+                  "section":"Communications"
+                  },
+                  {
+                  "name":"Globalstar",
+                  "section":"Communications"
+                  },
+                  {
+                  "name":"Amateur Radio",
+                  "section":"Communications"
+                  },
+                  {
+                  "name":"Experimental",
+                  "section":"Communications"
+                  },
+                  {
+                  "name":"Other Communications",
+                  "section":"Communications"
+                  },
+                  {
+                  "name":"GPS Operational",
+                  "section":"Navigation"
+                  },
+                  {
+                  "name":"Glonass Operational",
+                  "section":"Navigation"
+                  },
+                  {
+                  "name":"Galileo",
+                  "section":"Navigation"
+                  },
+                  {
+                  "name":"Satellite-Based Augmentation System (WAAS/EGNOS/MSAS)",
+                  "section":"Navigation"
+                  },
+                  {
+                  "name":"Navy Navigation Satellite System (NNSS)",
+                  "section":"Navigation"
+                  },
+                  {
+                  "name":"Russian LEO Navigation",
+                  "section":"Navigation"
+                  },
+                  {
+                  "name":"Space & Earth Science",
+                  "section":"Scientific"
+                  },
+                  {
+                  "name":"Geodetic",
+                  "section":"Scientific"
+                  },
+                  {
+                  "name":"Engineering",
+                  "section":"Scientific"
+                  },
+                  {
+                  "name":"Education",
+                  "section":"Scientific"
+                  },
+                  {
+                  "name":"Miscellaneous Military",
+                  "section":"Miscellaneous"
+                  },
+                  {
+                  "name":"Radar Calibration",
+                  "section":"Miscellaneous"
+                  },
+                  {
+                  "name":"CubeSats",
+                  "section":"Miscellaneous"
+                  },
+                  {
+                  "name":"Other Miscellaneous",
+                  "section":"Miscellaneous"
+                  }
+                  ]
+    
+}

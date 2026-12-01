@@ -1,0 +1,104 @@
+.class public final Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest$Builder;
+.super Ljava/lang/Object;
+.source "r8-map-id-1113f615c8907dd37b3b799993eac08307f39c8e23ddb0e6a8fe5326e62af20c"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Builder"
+.end annotation
+
+
+# instance fields
+.field private final a:Ljava/lang/String;
+
+.field private final b:Ljava/lang/String;
+
+.field private c:Landroid/os/Bundle;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .registers 3
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest$Builder;->a:Ljava/lang/String;
+
+    iput-object p2, p0, Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest$Builder;->b:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final build()Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest;
+    .registers 6
+
+    sget-object v0, Lcom/ironsource/mediationsdk/logger/IronLog;->API:Lcom/ironsource/mediationsdk/logger/IronLog;
+
+    iget-object v1, p0, Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest$Builder;->a:Ljava/lang/String;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "instanceId: "
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/ironsource/mediationsdk/logger/IronLog;->info(Ljava/lang/String;)V
+
+    new-instance v0, Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest;
+
+    iget-object v1, p0, Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest$Builder;->a:Ljava/lang/String;
+
+    iget-object v2, p0, Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest$Builder;->b:Ljava/lang/String;
+
+    iget-object v3, p0, Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest$Builder;->c:Landroid/os/Bundle;
+
+    const/4 v4, 0x0
+
+    invoke-direct {v0, v1, v2, v3, v4}, Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest;-><init>(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;Lkotlin/jvm/internal/f;)V
+
+    return-object v0
+.end method
+
+.method public final getAdm()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest$Builder;->b:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final getInstanceId()Ljava/lang/String;
+    .registers 2
+
+    iget-object v0, p0, Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest$Builder;->a:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final withExtraParams(Landroid/os/Bundle;)Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest$Builder;
+    .registers 2
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iput-object p1, p0, Lcom/unity3d/ironsourceads/interstitial/InterstitialAdRequest$Builder;->c:Landroid/os/Bundle;
+
+    return-object p0
+.end method

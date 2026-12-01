@@ -1,0 +1,40 @@
+.class public abstract Lgb/a;
+.super Ljava/lang/Object;
+.source "r8-map-id-1113f615c8907dd37b3b799993eac08307f39c8e23ddb0e6a8fe5326e62af20c"
+
+
+# static fields
+.field public static final a:Ljava/lang/reflect/Method;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 3
+
+    :try_start_0
+    const-class v0, Ljava/util/concurrent/ScheduledThreadPoolExecutor;
+
+    const-string v1, "setRemoveOnCancelPolicy"
+
+    sget-object v2, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
+    filled-new-array {v2}, [Ljava/lang/Class;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+    :try_end_e
+    .catchall {:try_start_0 .. :try_end_e} :catchall_f
+
+    goto :goto_10
+
+    :catchall_f
+    const/4 v0, 0x0
+
+    :goto_10
+    sput-object v0, Lgb/a;->a:Ljava/lang/reflect/Method;
+
+    return-void
+.end method

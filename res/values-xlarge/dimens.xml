@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<item type="dimen" name="abc_action_bar_content_inset_material">50.0%</item>
+<item type="dimen" name="abc_action_bar_content_inset_with_nav">70.00001%</item>
+<item type="dimen" name="abc_action_bar_default_height_material">45.000004%</item>
+<item type="dimen" name="abc_action_bar_default_padding_end_material">72.0%</item>
+</resources>

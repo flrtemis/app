@@ -1,0 +1,16 @@
+"question0" = "I can't find the compass in the app";
+"answer0" = "If you can't see the compass icon in the upper left corner of the Star Walk 2 main screen, it means that your device is not equipped with digital compass(magnetometer) that is required for the Star Spotter (the feature that allows you to track the sky) to be activated. Otherwise the app works as advertised on your device. You can use Star Walk and track the sky and observe stars, satellites, constellations in their proper place for your current location.";
+"question1" = "I can't restore my purchases";
+"answer1" = "If you have previously purchased items in Star Walk 2, please use the restore button or proceed with purchasing again in the Star Walk 2 Additional Contents section to get your purchases(or Star Walk Free unlock screen) Please make sure that you are using the same iTunes account(Google account) you’ve used to purchase those items, and you are using the same version of Star Walk 2 (there are two: Free to download and non-free).";
+"question2" = "I purchased all the additional content but the app icon says it's Free";
+"answer2" = "The label on the icon does not affect the content of the app. Free means it is free to download.";
+"question3" = "What is the difference between Star Walk 2 and Star Walk 2 Free?";
+"answer3" = "Star Walk 2 Free and Star Walk 2 has no difference in terms of content. Star Walk 2 Free is an Ads supported version to switch it off you should open Additional content and buy the In-App.";
+"question4" = "I purchased all the additional content but I can not find new objects in the app";
+"answer4" = "After the content has been successfully installed, the objects from the bundle can be found in the sky or with the search option (the magnifier icon in the bottom left corner of the Star Walk 2 main screen).";
+"question5" = "I'm tracking a satellite(comet) but its trajectory is not accurate";
+"answer5" = "Please make sure that you have a persistent Internet connection established on your device while tracking satellites(comets). Please note that satellites(comets) are available only for real tracking, the position is determined for current date and time.";
+"question6" = "A constellation image is shown wrong (reversed etc.)";
+"answer6" = "Your opinion is greatly appreciated.If you study ancient star atlases, you will notice that different astronomers throughout centuries pictured constellations differently. For instance, Cancer was depicted as a crab as well as a lobster, and even when you start digging for Homer's original text of the corresponding myth, there is still room for either one. When you think of it, there is no correct way to picture something that does not exist, these are all products of people's imagination. The important thing is that the stars are in correct places and constellations are formed by officially recognized star groupings. There are no factual mistakes in the app, but we certainly do not mind artistic interpretation where it is appropriate.";
+"question7" = "Where can I find the Earth in the sky?";
+"answer7" = "Star Walk 2 is about observing the sky from the Earth, you can not see an object in the sky when you are at the object.";

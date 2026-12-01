@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<dimen name="abc_action_bar_content_inset_material">440.0dip</dimen>
+<item type="dimen" name="abc_action_bar_content_inset_with_nav">60.000004%</item>
+<item type="dimen" name="abc_action_bar_default_height_material">90.0%</item>
+<item type="dimen" name="abc_action_bar_default_padding_end_material">60.000004%</item>
+<item type="dimen" name="abc_action_bar_default_padding_start_material">90.0%</item>
+<item type="dimen" name="abc_action_bar_elevation_material">55.000008%</item>
+<item type="dimen" name="abc_action_bar_icon_vertical_padding_material">79.99999%</item>
+</resources>

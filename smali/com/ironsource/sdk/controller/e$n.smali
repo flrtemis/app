@@ -1,0 +1,60 @@
+.class Lcom/ironsource/sdk/controller/e$n;
+.super Landroid/os/CountDownTimer;
+.source "r8-map-id-1113f615c8907dd37b3b799993eac08307f39c8e23ddb0e6a8fe5326e62af20c"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/ironsource/sdk/controller/e;->a(Lcom/ironsource/t8$e;Lcom/ironsource/X4;Ljava/lang/String;Ljava/lang/String;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/ironsource/sdk/controller/e;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ironsource/sdk/controller/e;JJ)V
+    .registers 6
+
+    iput-object p1, p0, Lcom/ironsource/sdk/controller/e$n;->a:Lcom/ironsource/sdk/controller/e;
+
+    invoke-direct {p0, p2, p3, p4, p5}, Landroid/os/CountDownTimer;-><init>(JJ)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onFinish()V
+    .registers 3
+
+    iget-object v0, p0, Lcom/ironsource/sdk/controller/e$n;->a:Lcom/ironsource/sdk/controller/e;
+
+    invoke-static {v0}, Lcom/ironsource/sdk/controller/e;->d(Lcom/ironsource/sdk/controller/e;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "Recovered Controller | Global Controller Timer Finish"
+
+    invoke-static {v0, v1}, Lcom/ironsource/sdk/utils/Logger;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/ironsource/sdk/controller/e$n;->a:Lcom/ironsource/sdk/controller/e;
+
+    const-string v1, "controller html - download timeout"
+
+    invoke-static {v0, v1}, Lcom/ironsource/sdk/controller/e;->j(Lcom/ironsource/sdk/controller/e;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public onTick(J)V
+    .registers 3
+
+    return-void
+.end method

@@ -1,0 +1,44 @@
+.class public final Lcom/unity3d/ads/core/domain/CommonGetAdObject;
+.super Ljava/lang/Object;
+.source "r8-map-id-1113f615c8907dd37b3b799993eac08307f39c8e23ddb0e6a8fe5326e62af20c"
+
+# interfaces
+.implements Lcom/unity3d/ads/core/domain/GetAdObject;
+
+
+# instance fields
+.field private final adRepository:Lcom/unity3d/ads/core/data/repository/AdRepository;
+
+
+# direct methods
+.method public constructor <init>(Lcom/unity3d/ads/core/data/repository/AdRepository;)V
+    .registers 2
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/unity3d/ads/core/domain/CommonGetAdObject;->adRepository:Lcom/unity3d/ads/core/data/repository/AdRepository;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public invoke(Ljava/lang/String;)Lcom/unity3d/ads/core/data/model/AdObject;
+    .registers 3
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget-object v0, p0, Lcom/unity3d/ads/core/domain/CommonGetAdObject;->adRepository:Lcom/unity3d/ads/core/data/repository/AdRepository;
+
+    invoke-static {p1}, Lcom/google/protobuf/kotlin/ByteStringsKt;->toByteStringUtf8(Ljava/lang/String;)Lcom/google/protobuf/ByteString;
+
+    move-result-object p1
+
+    invoke-interface {v0, p1}, Lcom/unity3d/ads/core/data/repository/AdRepository;->getAd(Lcom/google/protobuf/ByteString;)Lcom/unity3d/ads/core/data/model/AdObject;
+
+    move-result-object p1
+
+    return-object p1
+.end method

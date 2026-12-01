@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="AUTH_REQUIRE_TITLE">Visita &lt;b>facebook.com/device&lt;/b> e introduce el código que aparece más arriba.</string>
+<string name="CAMERA">Se ha producido un error inesperado al descargar una imagen.</string>
+<string name="CHOOSE_IMAGE">El inicio de sesión en WebView requiere permisos de INTERNET</string>
+<string name="CronetProviderClassName">Error de AndroidManifest</string>
+<string name="DOWNLOAD_COMPLETED">Te gusta</string>
+<string name="DOWNLOAD_DESCRIPTION">Me gusta</string>
+<string name="DOWNLOAD_STARTED">Cargando…</string>
+<string name="EXTERNAL_WRITE_PERMISSION_LACK">Cancelar</string>
+<string name="FreeformWindowOrientation_landscape">Entrar</string>
+<string name="FreeformWindowOrientation_portrait">Continuar con Facebook</string>
+<string name="FreeformWindowSize_maximize">Inicia sesión con Facebook</string>
+<string name="FreeformWindowSize_phone">Salir</string>
+<string name="FreeformWindowSize_tablet">Salir</string>
+<string name="INVALID_URL">Sesión iniciada como: %1$s</string>
+<string name="LOADING">Has iniciado sesión con Facebook</string>
+<string name="MEDIA_CAPTURE_PERMISSION_REQUEST">Enviar</string>
+<string name="MEDIA_CAPTURE_PERMISSION_REQUEST_TITLE">Compartir</string>
+<string name="MICROPHONE">Para conectar tu cuenta, abre la aplicación de Facebook en tu dispositivo móvil y comprueba las notificaciones.</string>
+<string name="ObbAccessPermissionMessage">- O -</string>
+<string name="ObbAccessPermissionSettingsButton">¿No eres tú?</string>
+<string name="PASSWORD">Continuar como %1$s</string>
+<string name="SAVE_IMAGE">Confirmar inicio de sesión</string>
+<string name="USERNAME">Ahora no</string>
+<string name="abc_action_bar_home_description">Inicia sesión con Facebook</string>
+<string name="abc_action_bar_up_description">Tú decides qué información quieres compartir con las aplicaciones.</string>
+</resources>

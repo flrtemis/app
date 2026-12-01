@@ -1,0 +1,274 @@
+{
+    "StoreItems":
+    [
+		{
+			"inappID":"SWStore.Constellations",
+			"storeIDs":["sw2.constellations_upgrade"],
+			"enabled":1,
+			"canOpen":0,
+			"parentBundle": "SWStore.UnlockAndSkypack",
+			"children":[]
+		},
+		{
+			"inappID":"SWStore.DSO",
+			"storeIDs":["sw2.DSO_upgrade"],
+			"enabled":1,
+			"canOpen":0,
+			"files":
+			[
+				{
+					"filename":"SWStore.DSO.zip",
+					"filesize":113092780
+				}
+			],
+			"parentBundle": "SWStore.UnlockAndSkypack",
+			"children":[]
+		},
+		{
+			"inappID":"SWStore.ExtSS",
+			"storeIDs":["sw2.extended_solar_system"],
+			"enabled":1,
+			"canOpen":0,
+			"files":
+			[
+				{
+					"filename":"SWStore.ExtSS.zip",
+					"filesize":19575231
+				}
+			],
+			"parentBundle": "SWStore.UnlockAndSkypack",
+			"children":[]
+		},
+		{
+			"inappID":"SWStore.Satellites",
+			"storeIDs":["sw2.satellites"],
+			"enabled":1,
+			"canOpen":0,
+			"files":
+			[
+				{
+					"filename":"SWStore.Satellites.zip",
+					"filesize":51119594
+				}
+			],
+			"parentBundle": "SWStore.UnlockAndSkypack",
+			"children":[]
+		},
+		{
+			"inappID":"SWStore.PlanetsUpgrade",
+			"storeIDs":["sw2.planets_upgrade"],
+			"enabled":1,
+			"files":
+			[
+				{
+					"filename":"SWStore.PlanetsUpgrade.zip",
+					"filesize":68106636
+				},
+				{
+					"filename":"Moon.index",
+					"filesize":65520
+				},
+				{
+					"filename":"Moon.data",
+					"filesize":136426485
+				},
+				{
+					"filename":"Venus.index",
+					"filesize":98267
+				},
+				{
+					"filename":"Venus.data",
+					"filesize":132781041
+				},
+				{
+					"filename":"Mars.index",
+					"filesize":65520
+				},
+				{
+					"filename":"Mars.data",
+					"filesize":49684513
+				}
+			],
+			"canOpen":0,
+			"parentBundle": "SWStore.UnlockAndSkypack",
+			"children":[]
+		},
+		{
+			"inappID":"SWStore.RED",
+			"storeIDs":["sw2.RED_planet"],
+			"enabled":1,
+			"canOpen":0,
+			"hidden":1,
+			"files":
+			[
+				{
+					"filename":"SWStore.RED.zip",
+					"filesize":27755684
+				},
+				{
+					"filename":"Mars.index",
+					"filesize":65520
+				},
+				{
+					"filename":"Mars.data",
+					"filesize":49684513
+				}
+			],
+			"parentBundle": "SWStore.UnlockAndSkypack",
+			"children":[]
+		},
+		{
+			"inappID": "SWStore.Unlock",
+			"storeIDs": ["sw2.unlock"],
+			"enabled": 1,
+			"canOpen": 0,
+			"parentBundle": "SWStore.UnlockAndSkypack",
+			"children": []
+		},
+		{
+			"inappID": "SWStore.UnlockAndSkypack",
+			"storeIDs": ["sw2.unlock_all"],
+			"enabled": 1,
+			"canOpen": 0,
+			"children": ["SWStore.Unlock","SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.SWKMovies"]
+		},
+		{
+			"inappID": "SWStore.UnlockAndSkypackSale",
+			"storeIDs": ["sw2.unlock_all_sale"],
+			"enabled": 1,
+			"canOpen": 0,
+			"children": ["SWStore.Unlock","SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.SWKMovies"]
+		},
+		{
+			"inappID":"SWStore.Skypack",
+			"storeIDs":["sw2.skypack", "sw2.skypack_sale"],
+			"enabled":1,
+			"canOpen":0,
+			"children":["SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.SWKMovies"]
+		},
+		{
+			"inappID": "SWStore.UnlockAndSkypackSubscription",
+			"storeIDs": ["sw2.unlock_all_subscription"],
+			"enabled": 1,
+			"canOpen:": 0,
+			"subscription": 1,
+			"trialDays": 7,
+			"children": ["SWStore.Unlock","SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.SWKMovies"]
+		},
+		{
+			"inappID":"SWStore.SWKMovies",
+			"storeIDs":["sw2.SWK_movies"],
+			"enabled":1,
+			"canOpen":0,
+			"parentBundle": "SWStore.UnlockAndSkypack",
+			"children":[]
+		},
+		{
+			"inappID": "Eastcolight.Telescope",
+			"storeIDs": ["sw2.eastcolight.telescope"],
+			"enabled": 1,
+			"canOpen": 0,
+			"children": []
+		},
+		{
+			"inappID":"SWStore.MarvelConstellations",
+			"storeIDs":["sw2.constellations_heroes"],
+			"enabled":1,
+			"hidden":1,
+			"canOpen":0,
+			"children":[]
+		},
+		{
+			"inappID":"SWStore.NBOChecker",
+			"storeIDs": ["sw2.opportunity_checker"],
+			"enabled": 1,
+			"hidden": 1,
+			"canOpen": 0,
+			"children": []
+		},
+		{
+			"inappID":"SWStore.groupA.month",
+			"storeIDs": ["sw2_free.unlock_all_subscription.a.month"],
+			"enabled": 1,
+			"hidden": 1,
+			"canOpen": 0,
+			"children": ["SWStore.Unlock","SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.SWKMovies"],
+			"subscription": 1
+		},
+		{
+			"inappID":"SWStore.groupA.monthT",
+			"storeIDs": ["sw2_free.unlock_all_subscription.a.month.T"],
+			"enabled": 1,
+			"hidden": 1,
+			"canOpen": 0,
+			"children": ["SWStore.Unlock","SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.SWKMovies"],
+			"subscription": 1,
+			"trialDays": 7
+		},
+		{
+			"inappID":"SWStore.groupA.year",
+			"storeIDs": ["sw2_free.unlock_all_subscription.a.year"],
+			"enabled": 1,
+			"hidden": 1,
+			"canOpen": 0,
+			"children": ["SWStore.Unlock","SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.SWKMovies"],
+			"subscription": 1
+		},
+		{
+			"inappID":"SWStore.groupA.yearT",
+			"storeIDs": ["sw2_free.unlock_all_subscription.a.year.T"],
+			"enabled": 1,
+			"hidden": 1,
+			"canOpen": 0,
+			"children": ["SWStore.Unlock","SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.SWKMovies"],
+			"subscription": 1,
+			"trialDays": 7
+		},
+		{
+			"inappID":"SWStore.groupB.month",
+			"storeIDs": ["sw2_free.unlock_all_subscription.b.month"],
+			"enabled": 1,
+			"hidden": 1,
+			"canOpen": 0,
+			"children": ["SWStore.Unlock","SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.SWKMovies"],
+			"subscription": 1
+		},
+		{
+			"inappID":"SWStore.groupB.monthT",
+			"storeIDs": ["sw2_free.unlock_all_subscription.b.month.T"],
+			"enabled": 1,
+			"hidden": 1,
+			"canOpen": 0,
+			"children": ["SWStore.Unlock","SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.SWKMovies"],
+			"subscription": 1,
+			"trialDays": 7
+		},
+		{
+			"inappID":"SWStore.groupB.year",
+			"storeIDs": ["sw2_free.unlock_all_subscription.b.year"],
+			"enabled": 1,
+			"hidden": 1,
+			"canOpen": 0,
+			"children": ["SWStore.Unlock","SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.SWKMovies"],
+			"subscription": 1
+		},
+		{
+			"inappID":"SWStore.groupB.yearT",
+			"storeIDs": ["sw2_free.unlock_all_subscription.b.year.T"],
+			"enabled": 1,
+			"hidden": 1,
+			"canOpen": 0,
+			"children": ["SWStore.Unlock","SWStore.Constellations","SWStore.DSO","SWStore.ExtSS","SWStore.Satellites","SWStore.PlanetsUpgrade","SWStore.SWKMovies"],
+			"subscription": 1,
+			"trialDays": 7
+		},
+		{
+			"inappID":"SWStore.skychart.Pack01",
+			"storeIDs":["sw2_free.skychart.pack01"],
+			"enabled":1,
+			"canOpen":0,
+			"consumable":1,
+			"children":[]
+		}
+	]
+}

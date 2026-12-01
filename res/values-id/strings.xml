@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="AUTH_REQUIRE_TITLE">Kunjungi &lt;b>facebook.com/device&lt;/b> dan masukkan kode yang ditampilkan di atas.</string>
+<string name="CAMERA">Kesalahan yang tidak diharapkan saat mengunduh gambar.</string>
+<string name="CHOOSE_IMAGE">Masuk WebView memerlukan izin INTERNET</string>
+<string name="CronetProviderClassName">Kesalahan AndroidManifest</string>
+<string name="DOWNLOAD_COMPLETED">Disukai</string>
+<string name="DOWNLOAD_DESCRIPTION">Suka</string>
+<string name="DOWNLOAD_STARTED">Memuat…</string>
+<string name="EXTERNAL_WRITE_PERMISSION_LACK">Batal</string>
+<string name="FreeformWindowOrientation_landscape">Masuk</string>
+<string name="FreeformWindowOrientation_portrait">Lanjutkan dengan Facebook</string>
+<string name="FreeformWindowSize_maximize">Masuk menggunakan Facebook</string>
+<string name="FreeformWindowSize_phone">Keluar</string>
+<string name="FreeformWindowSize_tablet">Keluar</string>
+<string name="INVALID_URL">Masuk sebagai: %1$s</string>
+<string name="LOADING">Masuk menggunakan Facebook</string>
+<string name="MEDIA_CAPTURE_PERMISSION_REQUEST">Kirim</string>
+<string name="MEDIA_CAPTURE_PERMISSION_REQUEST_TITLE">Berbagi</string>
+<string name="MICROPHONE">Untuk menghubungkan akun Anda, buka aplikasi Facebook di perangkat seluler Anda dan periksa pemberitahuan.</string>
+<string name="ObbAccessPermissionMessage">- ATAU -</string>
+<string name="ObbAccessPermissionSettingsButton">Bukan Anda?</string>
+<string name="PASSWORD">Konfirmasikan Masuk</string>
+<string name="SAVE_IMAGE">Anda memegang kendali - pilih info yang ingin Anda bagikan dengan aplikasi.</string>
+</resources>

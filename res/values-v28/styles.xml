@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<style name="AlertDialog.AppCompat" parent="@style/dummy_ae_5e" />
+<style name="AlertDialog.AppCompat.Light" parent="@style/dummy_ae_5f" />
+<style name="Animation.AppCompat.Dialog" parent="@style/dummy_ae_5b"><item name="dialogCornerRadius">?android:dialogCornerRadius</item></style>
+<style name="Animation.AppCompat.DropDownUp" parent="@style/dummy_ae_5c"><item name="dialogCornerRadius">?android:dialogCornerRadius</item></style>
+</resources>

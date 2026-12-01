@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<style name="AlertDialog.AppCompat" parent="@style/Theme.AppCompat" />
+<style name="AlertDialog.AppCompat.Light" parent="@style/Theme.AppCompat" />
+<style name="Animation.AppCompat.Dialog" parent="@style/Theme.AppCompat.Dialog" />
+<style name="Animation.AppCompat.DropDownUp" parent="@style/Theme.AppCompat.Dialog.Alert" />
+<style name="Animation.AppCompat.Tooltip" parent="@style/Theme.AppCompat.Dialog.MinWidth" />
+<style name="Base.AlertDialog.AppCompat" parent="@style/Theme.AppCompat.DialogWhenLarge" />
+<style name="Base.AlertDialog.AppCompat.Light" parent="@style/Theme.AppCompat.NoActionBar" />
+<style name="Base.Animation.AppCompat.Dialog" parent="@style/ThemeOverlay.AppCompat.Dark" />
+</resources>

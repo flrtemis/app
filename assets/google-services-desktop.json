@@ -1,0 +1,37 @@
+{
+  "project_info": {
+    "project_number": "235403714900",
+    "firebase_url": "https://star-walk-2-free-150304.firebaseio.com",
+    "project_id": "star-walk-2-free-150304",
+    "storage_bucket": "star-walk-2-free-150304.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235403714900:ios:7fafc591ef6b3f84",
+        "android_client_info": {
+          "package_name": "com.vitotechnology.StarWalk2Free"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyBby7iCccPa8rEisYNJfyzQOO6RCRNqheI"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 0
+        },
+        "appinvite_service": {
+          "status": 1
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "235403714900-0n0a29thg7bhl24ns5rp4e2tmctoke14.apps.googleusercontent.com"
+        }
+      ]
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<style name="AlertDialog.AppCompat" parent="@style/dummy_ae_5b" />
+<style name="AlertDialog.AppCompat.Light" parent="@style/dummy_ae_5c" />
+<style name="Animation.AppCompat.Dialog" parent="@style/Base.V23.Theme.AppCompat"><item name="colorError">?android:colorError</item></style>
+<style name="Animation.AppCompat.DropDownUp" parent="@style/Base.V23.Theme.AppCompat.Light"><item name="colorError">?android:colorError</item></style>
+<style name="Animation.AppCompat.Tooltip" parent="@style/Base.V7.Widget.AppCompat.Toolbar"><item name="android:touchscreenBlocksFocus">true</item><item name="android:keyboardNavigationCluster">true</item></style>
+<style name="Base.AlertDialog.AppCompat" parent="@style/dummy_ae_5d" />
+</resources>

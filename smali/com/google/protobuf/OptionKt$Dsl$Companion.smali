@@ -1,0 +1,48 @@
+.class public final Lcom/google/protobuf/OptionKt$Dsl$Companion;
+.super Ljava/lang/Object;
+.source "r8-map-id-1113f615c8907dd37b3b799993eac08307f39c8e23ddb0e6a8fe5326e62af20c"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/protobuf/OptionKt$Dsl;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/f;)V
+    .registers 2
+
+    invoke-direct {p0}, Lcom/google/protobuf/OptionKt$Dsl$Companion;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic _create(Lcom/google/protobuf/Option$Builder;)Lcom/google/protobuf/OptionKt$Dsl;
+    .registers 4
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v0, Lcom/google/protobuf/OptionKt$Dsl;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p1, v1}, Lcom/google/protobuf/OptionKt$Dsl;-><init>(Lcom/google/protobuf/Option$Builder;Lkotlin/jvm/internal/f;)V
+
+    return-object v0
+.end method

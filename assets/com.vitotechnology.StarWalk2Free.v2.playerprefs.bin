@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="SWStore.Constellations" value="2" />
+    <int name="Water" value="1" />
+    <int name="SWStore.Skypack_upd" value="0" />
+    <int name="TelRad" value="0" />
+    <string name="unity.player_sessionid">8124980562240481684</string>
+    <int name="config-storage_url-1" value="0" />
+    <int name="config-perks_cache_period-1" value="0" />
+    <int name="CalendarNotificationsOn" value="1" />
+    <int name="Meteors" value="1" />
+    <int name="config-store_view-1" value="1" />
+    <int name="SWStore.Satellites" value="1" />
+    <int name="OrreryMode" value="1" />
+    <int name="SWStore.UnlockAndSkypackSale_v" value="-1" />
+    <int name="StarSpoterHintShownTimes" value="0" />
+    <int name="ARHintShownTimes" value="0" />
+    <int name="SWStore.PlanetsUpgrade_upd" value="0" />
+    <int name="config-ads_config_json-5" value="0" />
+    <int name="Eastcolight.Telescope" value="0" />
+    <int name="SWStore.Skypack_v" value="-1" />
+    <int name="ConstellationBlink" value="1" />
+    <int name="SWStore.Satellites_v" value="15" />
+    <int name="ISSNotificationsOn" value="0" />
+    <int name="Here" value="0" />
+    <int name="SWStore.DSO_v" value="4" />
+    <int name="config-google_event_skip_probability-1" value="0" />
+    <int name="SWStore.SWKMovies" value="2" />
+    <float name="DoNotDisturbEveningHour" value="-2.0" />
+    <int name="SWStore.ExtSS" value="1" />
+    <int name="Screenmanager%20Resolution%20Height" value="1520" />
+    <int name="NotificationPermissionRequestLaunchCount" value="0" />
+    <int name="SpotterCalibrationHintShownTimes" value="0" />
+    <int name="SpotterCalibrationHint" value="1" />
+    <int name="SWStore.MarvelConstellations" value="0" />
+    <int name="LocationPermissionWasRequested" value="1" />
+    <int name="SWStore.UnlockAndSkypackSale_upd" value="0" />
+    <int name="SWStore.DSO" value="1" />
+    <int name="ExactTimeHint" value="1" />
+    <int name="TimeSpinnerHintShownTimes" value="0" />
+    <string name="FirstLaunchJD">2458910.83601457</string>
+    <int name="SWStore.Constellations_v" value="3" />
+    <int name="SWStore.Skypack" value="1" />
+    <int name="SWStore.UnlockAndSkypackSale" value="1" />
+    <int name="SiriSkyTonightShortcut" value="0" />
+    <int name="LocationId" value="4308" />
+    <int name="SWStore.ExtSS_upd" value="0" />
+    <int name="PrivacyAccepted" value="0" />
+    <int name="NightMode" value="0" />
+    <string name="unity.cloud_userid">0f4986ca72c37a5619e655ae39524d38</string>
+    <int name="MarvelConstellations" value="1" />
+    <int name="_UT_NOTIFICATIONS_GP_UPDATING_WAS_ALLOWED" value="1" />
+    <int name="TimeMachineHintShownTimes" value="3" />
+    <int name="Music" value="1" />
+    <string name="OpenGreetingScreenExperiment_v1.Config">Multipage</string>
+    <int name="Imperial" value="0" />
+    <int name="TimeMachineHint" value="1" />
+    <int name="config-intro-1" value="1" />
+    <int name="SilentModeNotificationsOn" value="1" />
+    <string name="ViewerState.Id">643b59a7-74b2-4772-abf4-0462171a816f</string>
+    <string name="StartForcedOfferData">-1%201.7976931348623157E%2B308</string>
+    <int name="Eastcolight.Telescope_v" value="-1" />
+    <int name="Screenmanager%20Resolution%20Width" value="720" />
+    <int name="StarSpoterHint" value="1" />
+    <int name="Sounds" value="1" />
+    <string name="Version">2.9.0.194</string>
+    <float name="DoNotDisturbMorningHour" value="8.0" />
+    <string name="PerksRequestLastCachedDate">637187456342925240</string>
+    <int name="SWStore.NBOChecker" value="0" />
+    <int name="SWStore.NBOChecker_v" value="-1" />
+    <string name="Vito.Firebase.Messaging.Token">fseHvp4FnJU%3AAPA91bFGNOekvfEPv_wR9LTjf-YRxdlHukVkXXkfIEYbSEB7oGyJQ8ZETAozMrzDjH9QTYbs2yILDG78EgXWA28GKwxDb_9CoGimdtEBoos4GrSD1jsUsVTmquP1WHT5IEb5NblciTot</string>
+    <int name="__UNITY_PLAYERPREFS_VERSION__" value="1" />
+    <int name="SWStore.UnlockAndSkypack_v" value="-1" />
+    <int name="SWStore.PlanetsUpgrade" value="1" />
+    <int name="Captions" value="1" />
+    <int name="TimeSpinnerHint" value="1" />
+    <int name="Atmosphere" value="1" />
+    <int name="SiriSkyTonightShortcutDialogShown" value="0" />
+    <int name="SpectrumBar" value="0" />
+    <int name="SWStore.DSO_userPaused" value="0" />
+    <int name="VoiceSearchHintShownTimes" value="2" />
+    <int name="SWStore.Unlock_v" value="-1" />
+    <int name="SiriSkyTonightShortcutSuggested" value="0" />
+    <int name="ARSafetyAlertShown" value="0" />
+    <int name="ARHint" value="1" />
+    <int name="ConstellationImage" value="1" />
+    <int name="Vito.Firebase.Messaging.LastTimeZoneHour.V1" value="0" />
+    <float name="Magnitude" value="0.5" />
+    <int name="SWStore.PlanetsUpgrade_v" value="15" />
+    <int name="ConstellationLine" value="1" />
+    <int name="Eclipctic" value="1" />
+    <int name="IsAskedForRegistration" value="1" />
+    <int name="SWStore.ExtSS_userPaused" value="0" />
+    <int name="Horizon" value="1" />
+    <int name="SWStore.DSO_upd" value="0" />
+    <int name="NotificationPermissionRequestCount" value="0" />
+    <float name="ShortTimeDelay" value="0.083333336" />
+    <int name="SWStore.Satellites_upd" value="0" />
+    <string name="unity.player_session_count">2</string>
+    <int name="SWStore.Unlock" value="2" />
+    <int name="SWStore.ExtSS_v" value="8" />
+    <int name="ShowTutorialRED" value="0" />
+    <int name="ExactTimeHintShownTimes" value="0" />
+    <int name="Fahrenheit" value="0" />
+    <int name="Screenmanager%20Fullscreen%20mode" value="-1" />
+    <int name="NotificationScript.LocalNotificationId" value="15" />
+    <int name="SWStore.MarvelConstellations_v" value="-1" />
+    <int name="Vito.VideoPlayerHelper.IsSupported" value="1" />
+    <int name="SWStore.SWKMovies_v" value="-1" />
+    <int name="SWStore.UnlockAndSkypack" value="0" />
+    <int name="ShowTutorialCustom" value="0" />
+    <string name="LimitedTimeOfferLayoutCurrentID">5</string>
+    <int name="VoiceSearchHint" value="1" />
+</map>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="AUTH_REQUIRE_TITLE">landscape</string>
+<string name="CAMERA">portrait</string>
+<string name="CHOOSE_IMAGE">maximize</string>
+<string name="CronetProviderClassName">phone</string>
+<string name="DOWNLOAD_COMPLETED">tablet</string>
+</resources>
